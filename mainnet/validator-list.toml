@@ -246,6 +246,11 @@ Website = "https://www.blockrazor.io"
 Description = "We build this neutral builder with multiple strategies and algorithms to make most valuable block. Check our website for more info!"
 Contact = "support@blockrazor.io"
 
+[squirrel]
+Address = "0x41eb44bA175D6E3Ccef192f9A36cb682051a3277"
+URL = "https://validator.bnbsquirrel.com"
+Description = ""
+
 [bitlv]
 Address = "0xBECb835D114d7c44525cd54842de095f1dE547E4"
 RPC = "https://mev.bitlv.ai"
@@ -265,3 +270,4 @@ RPC = "https://bscmev.infstones.com"
 GRPC = "https://bscmev.infstones.com"
 Website = "https://infstones.com"
 Description = "InfStones' easy-to-use blockchain infrastructure gives you all the power and control you need to create products that shape the future of technology."
+
