@@ -43,6 +43,7 @@ Description = "Your Gateway to the BNB Smart Chain Network. BscScan is the leadi
 [certik]
 Address = "0xb4647b856cb9c3856d559c885bed8b43e0846a47"
 RPC = "https://bsc-mev-mainnet.certikrpc.io"
+GRPC = "https://bsc-mev-mainnet.certikrpc.io"
 Description = "The is certik org on BSC network."
 
 [ciscox]
