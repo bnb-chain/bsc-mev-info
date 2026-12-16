@@ -47,7 +47,8 @@ Description = "The is certik org on BSC network."
 
 [ciscox]
 Address = "0x025a4e09ea947b8d695f53ddfdd48ddb8f9b06b7"
-URL = "https://mev.ciscox.io"
+RPC = "https://mev.ciscox.io"
+GRPC = "https://mev.ciscox.io"
 Description = ""
 
 [coda]
