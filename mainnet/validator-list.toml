@@ -27,7 +27,8 @@ Description = "Ankr Staking - makes staking, liquid staking, and other yield-ear
 
 [axion]
 Address = "0xc2d534f079444e6e7ff9dabb3fd8a26c607932c8"
-URL = "https://rpc-bsc-mev.blockaxion.io"
+RPC = "https://rpc-bsc-mev.blockaxion.io"
+GRPC = "https://rpc-bsc-mev.blockaxion.io"
 Description = ""
 
 [bnbeve]
