@@ -167,6 +167,7 @@ Description = "MATH is a multi-chain and cross-chain blockchain assets hub, and 
 [namelix]
 Address = "0xf8de5e61322302b2c6e0a525cc842f10332811bf"
 RPC = "https://bnbmev.namelixtech.io"
+GRPC = "https://bnbmev.namelixtech.io"
 
 [nexa]
 Address = "0xd849d1df66bff1c2739b4399425755c2e0fabbab"
